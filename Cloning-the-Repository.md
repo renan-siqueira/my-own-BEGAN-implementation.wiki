@@ -2,6 +2,8 @@
 
 Cloning a GitHub repository creates a local copy of a remote repo. This allows you to save all versions of files and the entire commit history on your local machine, enabling you to work on the project, make changes, and even contribute back.
 
+---
+
 ## Step-by-step Guide
 
 ### 1. Ensure you have Git Installed:
@@ -32,11 +34,15 @@ cd my-own-BEGAN-implementation
 
 Now, you're inside your local copy and ready to explore or make changes!
 
+---
+
 ## Troubleshooting Common Issues
 
 - **Permission Denied (publickey):** This error occurs when Git doesn't have the necessary permissions to connect to the repository. It's often due to not having SSH keys set up. You can either set up SSH keys or use the HTTPS URL (as shown above) to clone the repo.
 
 - **Repository Not Found:** Ensure you have the correct URL of the repository. Also, make sure you have access to private repositories if the repo isn't public.
+
+---
 
 ## Additional Resources
 
