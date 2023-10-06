@@ -16,41 +16,24 @@ The culmination of these efforts is this project. After overcoming the challenge
 
 - [About BEGAN](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/00.-About-BEGAN): An overview of the BEGAN architecture, its unique features, and why it stands out in the world of GANs.
 
-- [Cloning the Repository](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Cloning-the-Repository): Step-by-step guide on how to get the project's source code onto your local machine.
+- [Cloning the Repository](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/01.-Cloning-the-Repository): Step-by-step guide on how to get the project's source code onto your local machine.
 
-- [Setting Up the Virtual Environment](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Setting-Up-the-Virtual-Environment): Creating an isolated environment for the project to ensure dependencies don't clash.
+- [Setting Up the Virtual Environment](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/02.-Setting-Up-the-Virtual-Environment): Creating an isolated environment for the project to ensure dependencies don't clash.
 
-- [Installing Dependencies](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Installing-Dependencies): Instructions on installing the necessary libraries and tools.
+- [Installing Dependencies](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/03.-Installing-Dependencies): Instructions on installing the necessary libraries and tools.
 
-- [Configuring the GPU](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Configuring-the-GPU): 
-Steps to leverage GPU acceleration, ensuring faster computations during training.
+- [Configuring the GPU](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/04.-Configuring-the-GPU): Steps to leverage GPU acceleration, ensuring faster computations during training.
 
-- [Preparing the Dataset](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Preparing-the-Dataset): Details on how to set up your dataset for training.
+- [Preparing the Dataset](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/05.-Preparing-the-Dataset): Details on how to set up your dataset for training.
 
-- [Configuring Training Parameters](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Configuring-Training-Parameters): 
+- [Configuring Training Parameters](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/06.-Configuring-Training-Parameters): How to customize and configure parameters for training the model.
 
-How to customize and configure parameters for training the model.
+- [Training the Model](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/07.-Training-the-Model): A guide to initiating the training process.
 
-- [Training the Model](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Training-the-Model)
+- [Generating Images with the Trained Model](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/08.-Generating-Images-with-the-Trained-Model): Instructions on how to use the trained model to generate images.
 
-A guide to initiating the training process.
+- [Generating Videos Through Image Interpolation](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/09.-Generating-Videos-Through-Image-Interpolation): How to generate videos by interpolating between generated images.
 
-- [Generating Images with the Trained Model](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Generating-Images)
+- [Contribution and Community Guidelines](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/10.-Contribution-and-Community-Guidelines): Guidelines for those interested in contributing to the project.
 
-Instructions on how to use the trained model to generate images.
-
-- [Generating Videos Through Image Interpolation](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Generating-Videos)
-
-How to generate videos by interpolating between generated images.
-
-- [Contribution and Community Guidelines](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Contribution-and-Community-Guidelines)
-
-Guidelines for those interested in contributing to the project.
-
-- [License and Copyright](https://github.com/your_username/my-own-BEGAN-implementation/wiki/License-and-Copyright)
-
-Information regarding the project's licensing and copyright.
-
----
-
-Feel free to navigate through the topics using the index above. Should you have any questions or feedback, don't hesitate to [contact us](https://github.com/your_username/my-own-BEGAN-implementation/wiki/Contact-&-Support).
+- [License and Copyright](https://github.com/renan-siqueira/my-own-BEGAN-implementation/wiki/11.-License-and-Copyright): Information regarding the project's licensing and copyright.
