@@ -6,6 +6,14 @@ Hello and welcome to the official wiki for the "My Own BEGAN Implementation" pro
 
 ## Motivation Behind the Project
 
-Embarking on the journey to create a BEGAN from scratch is no small feat. I encountered numerous challenges and hurdles, each requiring patience, perseverance, and a deep dive into the intricate realm of Generative Adversarial Networks. Each obstacle I faced, each line of code I debugged, and each paper I consulted, expanded my understanding and fueled my resolve.
+Embarking on the journey to create a BEGAN architecture from scratch is no simple task. Throughout the process, I faced a multitude of challenges and obstacles, each requiring patience, perseverance and a deep immersion into the world of Generative Adversarial Networks. Every obstacle I overcame, every line of code I refined, and every research article I read further deepened my understanding of GANs.
 
-The culmination of these efforts is this project. After overcoming the challenges and successfully crafting my BEGAN, I felt compelled to simplify the journey for others. I envisioned a tool that would allow enthusiasts and researchers to harness the power of BEGAN without undergoing the same tribulations I faced. Thus, this project was born. Designed for simplicity and intuitiveness, it removes the complexities and intricacies, making BEGAN accessible and user-friendly. From easy configurations to intuitive execution, every facet of this project is crafted to offer a straightforward and enriching experience.
+This project is the result of all this work. After successfully navigating these challenges and crafting my own BEGAN, I felt the desire to simplify the experience for others. I envisioned a tool that would enable enthusiasts and researchers to leverage BEGAN's capabilities without facing the steep learning curve I faced.
+
+And so this project was born.
+
+Designed with simplicity and ease of use in mind, it makes the BEGAN architecture accessible and straightforward. From simple, centralized configurations to intuitive execution, every aspect of this project is tailored to offer a hassle-free and enriching experience.
+
+---
+
+Clone this project and check it out!
