@@ -4,9 +4,13 @@ Generative Adversarial Networks (GANs) are a class of machine learning models in
 
 GANs consist of two neural networks - the Generator and the Discriminator - which work in tandem. The generator tries to produce data, while the discriminator attempts to differentiate between real and generated data. The competition between these two networks drives the improvement of the generator's outputs.
 
+---
+
 ## What is BEGAN?
 
 Boundary Equilibrium Generative Adversarial Network (BEGAN) is a variation of GANs that introduces a novel equilibrium concept to stabilize training. This equilibrium helps in balancing the power of the generator and discriminator, ensuring neither becomes too dominant. This balance results in more consistent training and often leads to higher-quality generated images compared to some other GAN architectures.
+
+---
 
 ## Advantages of BEGAN
 
@@ -17,6 +21,8 @@ Boundary Equilibrium Generative Adversarial Network (BEGAN) is a variation of GA
 1. **Flexibility:** BEGAN can be adapted to various datasets and use cases with minimal parameter tweaking.
 
 1. **Less Hyperparameter Sensitivity:** BEGAN is observed to be less sensitive to hyperparameter choices, making it more user-friendly for newcomers to GANs.
+
+---
 
 ## External Resources
 
