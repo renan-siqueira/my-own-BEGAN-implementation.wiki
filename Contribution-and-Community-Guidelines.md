@@ -19,7 +19,7 @@ This allows you to freely experiment with changes without affecting the original
 After forking, clone the repository to your local machine:
 
 ```bash
-git clone https://github.com/your_username/my-own-BEGAN-implementation.git
+git clone https://github.com/<YOUR_USERNAME>/my-own-BEGAN-implementation.git
 ```
 
 Replace `your_username` with your GitHub username.
