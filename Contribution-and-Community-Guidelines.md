@@ -22,7 +22,7 @@ After forking, clone the repository to your local machine:
 git clone https://github.com/<YOUR_USERNAME>/my-own-BEGAN-implementation.git
 ```
 
-Replace `your_username` with your GitHub username.
+Replace `YOUR_USERNAME` with your GitHub username.
 
 ### 3. Create a New Branch:
 
